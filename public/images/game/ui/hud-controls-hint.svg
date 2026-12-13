@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 64" width="420" height="64" role="img" aria-label="Keyboard Control Hints">
+  <!-- Panel -->
+  <rect x="6" y="8" width="408" height="48" rx="12" fill="#11131A"/>
+  <rect x="2" y="4" width="408" height="48" rx="12" fill="#FFFFFF" stroke="#11131A" stroke-width="2.5"/>
+
+  <!-- A / D Move -->
+  <g transform="translate(14,13)">
+    <rect x="0" y="2" width="26" height="26" rx="5" fill="#11131A"/>
+    <rect x="0" y="0" width="26" height="26" rx="5" fill="#B8E1FF" stroke="#11131A" stroke-width="2"/>
+    <text x="13" y="17" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="13" fill="#11131A">A</text>
+
+    <rect x="31" y="2" width="26" height="26" rx="5" fill="#11131A"/>
+    <rect x="31" y="0" width="26" height="26" rx="5" fill="#B8E1FF" stroke="#11131A" stroke-width="2"/>
+    <text x="44" y="17" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="13" fill="#11131A">D</text>
+
+    <text x="66" y="17" font-family="'Courier New', monospace" font-weight="700" font-size="11" fill="#1E325C">MOVE</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="126" y1="14" x2="126" y2="42" stroke="#B8E1FF" stroke-width="2" stroke-dasharray="3 3"/>
+
+  <!-- SPACE Jump -->
+  <g transform="translate(138,13)">
+    <rect x="0" y="2" width="76" height="26" rx="5" fill="#11131A"/>
+    <rect x="0" y="0" width="76" height="26" rx="5" fill="#E2FF4A" stroke="#11131A" stroke-width="2"/>
+    <text x="38" y="17" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="12" fill="#11131A">SPACE</text>
+    <text x="85" y="17" font-family="'Courier New', monospace" font-weight="700" font-size="11" fill="#1E325C">JUMP</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="270" y1="14" x2="270" y2="42" stroke="#B8E1FF" stroke-width="2" stroke-dasharray="3 3"/>
+
+  <!-- E Interact -->
+  <g transform="translate(282,13)">
+    <rect x="0" y="2" width="28" height="26" rx="5" fill="#11131A"/>
+    <rect x="0" y="0" width="28" height="26" rx="5" fill="#22D3EE" stroke="#11131A" stroke-width="2"/>
+    <text x="14" y="17" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="13" fill="#11131A">E</text>
+    <text x="37" y="17" font-family="'Courier New', monospace" font-weight="700" font-size="11" fill="#1E325C">INTERACT</text>
+  </g>
+</svg>

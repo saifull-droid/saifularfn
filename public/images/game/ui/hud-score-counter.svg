@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="Score and Collectible Counter">
+  <!-- Hard shadow -->
+  <rect x="8" y="10" width="206" height="46" rx="10" fill="#11131A"/>
+  <!-- Outer frame -->
+  <rect x="4" y="6" width="206" height="46" rx="10" fill="#B8E1FF" stroke="#11131A" stroke-width="2.5"/>
+  <!-- Star badge icon -->
+  <circle cx="30" cy="29" r="15" fill="#E2FF4A" stroke="#11131A" stroke-width="2"/>
+  <path d="M30 18l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#FFFFFF" stroke="#11131A" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Digital LCD Screen -->
+  <rect x="54" y="13" width="146" height="32" rx="6" fill="#14213D" stroke="#11131A" stroke-width="2"/>
+  <text x="64" y="26" font-family="'Courier New', monospace" font-weight="700" font-size="9" letter-spacing="1.2" fill="#22D3EE">STARS / SCORE</text>
+  <text x="64" y="40" font-family="'Courier New', monospace" font-weight="900" font-size="15" letter-spacing="1.5" fill="#E2FF4A">0000</text>
+  <text x="190" y="40" text-anchor="end" font-family="'Courier New', monospace" font-weight="700" font-size="12" fill="#FFFFFF">00/12</text>
+</svg>

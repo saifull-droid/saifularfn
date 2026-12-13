@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="SAIFUL.ZIP Digital Identification Card Design">
+  <defs>
+    <linearGradient id="skyBackdrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6EB5FF"/>
+      <stop offset="55%" stop-color="#9FD2FF"/>
+      <stop offset="100%" stop-color="#DDF2FF"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#14213D" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="photoClip">
+      <rect x="92" y="156" width="168" height="196" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sky Blue Gradient Backdrop -->
+  <rect x="0" y="0" width="720" height="520" fill="url(#skyBackdrop)"/>
+
+  <!-- Subtle Y2K Pixel Sparkles in Sky -->
+  <path d="M56 54h4v8h8v4h-8v8h-4v-8h-8v-4h8z" fill="#FFFFFF" opacity="0.8"/>
+  <path d="M664 76h3v6h6v3h-6v6h-3v-6h-6v-3h6z" fill="#E2FF4A" opacity="0.9"/>
+  <path d="M642 368h4v7h7v4h-7v7h-4v-7h-7v-4h7z" fill="#FFFFFF" opacity="0.75"/>
+
+  <!-- White Digital Identification Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="56" y="44" width="608" height="352" rx="18" fill="#FFFFFF" stroke="#11131A" stroke-width="2"/>
+  </g>
+
+  <!-- Top Left: Lime Yellow Oval + Editorial SAIFUL.ZIP Title -->
+  <ellipse cx="148" cy="96" rx="56" ry="22" fill="#E2FF4A"/>
+  <text x="94" y="106" font-family="'Georgia', 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="-0.3" fill="#11131A">SAIFUL<tspan font-style="italic" font-weight="400" fill="#1E325C">.ZIP</tspan></text>
+
+  <!-- Top Right: IDENTIFICATION CARD Header & Serial -->
+  <text x="630" y="84" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1.4" fill="#11131A">IDENTIFICATION CARD</text>
+  <text x="630" y="106" text-anchor="end" font-family="'Courier New', monospace" font-size="14" font-weight="700" fill="#11131A">NO. <tspan text-decoration="underline">202604120001</tspan></text>
+  <text x="630" y="124" text-anchor="end" font-family="'Courier New', monospace" font-size="14" font-weight="700" fill="#1E325C">&gt;</text>
+
+  <!-- Left Photo Frame using public/images/personal/profile.jpg -->
+  <rect x="92" y="156" width="168" height="196" fill="#B8E1FF"/>
+  <image href="../../personal/profile.jpg" x="92" y="156" width="168" height="196" preserveAspectRatio="xMidYMin slice" clip-path="url(#photoClip)"/>
+  <rect x="92" y="156" width="168" height="196" fill="none" stroke="#11131A" stroke-width="1.8"/>
+
+  <!-- Caption under photo -->
+  <text x="176" y="368" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-style="italic" font-size="10.5" fill="#11131A">the bearer of this card welcomes you to</text>
+  <text x="176" y="381" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-style="italic" font-size="10.5" fill="#11131A">SAIFUL.ZIP interactive portfolio world.</text>
+
+  <!-- Right Side: Identity Fields with Dotted Dividers -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">
+    <!-- Row 1 -->
+    <text x="304" y="176" font-weight="700" fill="#11131A">Nama / Name</text>
+    <text x="626" y="176" text-anchor="end" fill="#1E325C">Saiful</text>
+    <line x1="304" y1="188" x2="626" y2="188" stroke="#11131A" stroke-width="1.6" stroke-dasharray="2 5"/>
+
+    <!-- Row 2 -->
+    <text x="304" y="216" font-weight="700" fill="#11131A">Format / Type</text>
+    <text x="626" y="216" text-anchor="end" fill="#1E325C">Portfolio &amp; Digital CV</text>
+    <line x1="304" y1="228" x2="626" y2="228" stroke="#11131A" stroke-width="1.6" stroke-dasharray="2 5"/>
+
+    <!-- Row 3 -->
+    <text x="304" y="256" font-weight="700" fill="#11131A">Sertifikasi / Certs</text>
+    <text x="626" y="256" text-anchor="end" fill="#1E325C">CCNA · Linux</text>
+    <line x1="304" y1="268" x2="626" y2="268" stroke="#11131A" stroke-width="1.6" stroke-dasharray="2 5"/>
+
+    <!-- Row 4 -->
+    <text x="304" y="296" font-weight="700" fill="#11131A">Tema / Aesthetic</text>
+    <text x="626" y="296" text-anchor="end" fill="#1E325C">2D Pixel Platformer · Y2K</text>
+    <line x1="304" y1="308" x2="626" y2="308" stroke="#11131A" stroke-width="1.6" stroke-dasharray="2 5"/>
+
+    <!-- Row 5 -->
+    <text x="304" y="336" font-weight="700" fill="#11131A">Status / Pass</text>
+    <text x="626" y="336" text-anchor="end" font-weight="700" fill="#1E325C">ACTIVE // READY</text>
+  </g>
+
+  <!-- Three Lime Yellow Circular Action Buttons Below Card -->
+  <!-- Button 1: Plus / Enter World -->
+  <g transform="translate(248,434)">
+    <circle cx="0" cy="0" r="28" fill="#E2FF4A" stroke="#11131A" stroke-width="2"/>
+    <line x1="-10" y1="0" x2="10" y2="0" stroke="#11131A" stroke-width="2.4" stroke-linecap="square"/>
+    <line x1="0" y1="-10" x2="0" y2="10" stroke="#11131A" stroke-width="2.4" stroke-linecap="square"/>
+  </g>
+
+  <!-- Button 2: Portfolio / Game Avatar Icon -->
+  <g transform="translate(360,434)">
+    <circle cx="0" cy="0" r="28" fill="#E2FF4A" stroke="#11131A" stroke-width="2"/>
+    <path d="M-12 -6h7l3 3h12v13h-22z" fill="none" stroke="#11131A" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="-7" y1="3" x2="7" y2="3" stroke="#11131A" stroke-width="1.8"/>
+  </g>
+
+  <!-- Button 3: Close / Quick CV -->
+  <g transform="translate(472,434)">
+    <circle cx="0" cy="0" r="28" fill="#E2FF4A" stroke="#11131A" stroke-width="2"/>
+    <line x1="-8" y1="-8" x2="8" y2="8" stroke="#11131A" stroke-width="2.4" stroke-linecap="square"/>
+    <line x1="8" y1="-8" x2="-8" y2="8" stroke="#11131A" stroke-width="2.4" stroke-linecap="square"/>
+  </g>
+
+  <!-- Bottom Y2K Pill Badge -->
+  <rect x="282" y="478" width="156" height="26" rx="13" fill="#1E325C" opacity="0.32"/>
+  <text x="360" y="495" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#FFFFFF">SAIFUL.ZIP // ID PASS</text>
+</svg>
