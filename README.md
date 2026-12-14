@@ -2,7 +2,7 @@
 
 Personal portfolio dan digital CV interaktif berbasis web dengan konsep **2D Pixel-Art Platformer Game**, **NewJeans-inspired Y2K aesthetic**, dan **Interactive Digital Identification Card**.
 
-> **Status Proyek (Tahap 1):** Persiapan struktur folder dan dokumentasi brief awal. Belum ada implementasi kode website maupun aset visual.
+> **Status Proyek:** > Website telah dikembangkan dan berhasil dipublikasikan melalui Vercel. Pengembangan dan pembaruan fitur dilakukan secara bertahap.
 
 ---
 
@@ -69,3 +69,12 @@ Disiapkan sebagai kerangka kode aplikasi web untuk tahap implementasi berikutnya
 - **`src/data/`** — Data terstruktur untuk konten portofolio (profil diri, riwayat magang, daftar proyek, daftar sertifikat, dan tautan kontak).
 - **`src/styles/`** — Konfigurasi gaya global, variabel tema warna, tipografi Y2K/pixel, dan utilitas styling.
 - **`src/utils/`** — Fungsi pembantu umum (loader aset, formatter data, deteksi input/perangkat, dsb.).
+
+## Teknologi yang Digunakan
+- **HTML5** — Struktur halaman website.
+- **CSS3** — Styling, layout, animasi, dan desain responsif.
+- **JavaScript (ES6+)** — Logika interaksi dan fungsionalitas website.
+- **React.js** — Pengembangan antarmuka berbasis komponen.
+- **Vite** — Development server dan build tool.
+- **Git & GitHub** — Version control dan penyimpanan source code.
+- **Vercel** — Hosting dan deployment website.
